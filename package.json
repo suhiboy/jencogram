@@ -1,0 +1,28 @@
+{
+  "name": "jencogram",
+  "version": "1.0.0",
+  "description": "family social network",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/suhiboy/jencogram.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/suhiboy/jencogram/issues"
+  },
+  "homepage": "https://github.com/suhiboy/jencogram#readme",
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.2.1",
+    "multer": "^2.0.2",
+    "nanoid": "^5.1.6"
+  }
+}
