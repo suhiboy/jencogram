@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Jencogram</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="top-bar">
+      <div class="brand">
+        <span class="brand-mark">J</span>
+        <span class="brand-name">Jencogram</span>
+      </div>
+      <div class="user-actions">
+        <span id="user-label" class="user-label"></span>
+        <button id="logout-btn" class="btn ghost hidden" type="button">
+          Log out
+        </button>
+      </div>
+    </header>
+
+    <main class="page">
+      <div id="status" class="status hidden"></div>
+
+      <section id="auth-section" class="card">
+        <h1>Family, friends, and real moments.</h1>
+        <p class="muted">
+          Sign in with your email. New accounts stay pending until the admin
+          approves.
+        </p>
+
+        <form id="request-form" class="stack">
+          <label class="field">
+            Email
+            <input
+              id="request-email"
+              type="email"
+              placeholder="you@example.com"
+              required
+            />
+          </label>
+          <button class="btn primary" type="submit">Request access code</button>
+        </form>
+
+        <div class="divider"></div>
+
+        <form id="verify-form" class="stack">
+          <label class="field">
+            Email
+            <input
+              id="verify-email"
+              type="email"
+              placeholder="you@example.com"
+              required
+            />
+          </label>
+          <label class="field">
+            Access code
+            <input id="verify-code" type="text" placeholder="123456" required />
+          </label>
+          <button class="btn secondary" type="submit">Verify and sign in</button>
+        </form>
+      </section>
+
+      <section id="pending-section" class="card hidden">
+        <h2>Thanks! You are pending approval.</h2>
+        <p class="muted">
+          The admin will review your request. Once approved, request a new code
+          to sign in.
+        </p>
+        <button id="pending-back" class="btn ghost" type="button">
+          Back to sign in
+        </button>
+      </section>
+
+      <section id="app-section" class="hidden">
+        <section class="card composer">
+          <h2>Create a post</h2>
+          <form id="composer-form" class="stack">
+            <label class="field">
+              Say something
+              <textarea
+                id="post-text"
+                rows="3"
+                placeholder="Share a moment..."
+              ></textarea>
+            </label>
+            <label class="field">
+              Add a photo or video
+              <input id="post-media" type="file" accept="image/*,video/*" />
+            </label>
+            <button class="btn primary" type="submit">Share</button>
+          </form>
+        </section>
+
+        <section id="admin-section" class="card hidden">
+          <h2>Pending family approvals</h2>
+          <div id="pending-list" class="pending-list"></div>
+        </section>
+
+        <section id="feed" class="feed"></section>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
